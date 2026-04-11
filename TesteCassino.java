@@ -5,16 +5,16 @@ import javax.swing.JOptionPane;
 public class TesteCassino {
     public static void main(String[] args){
     //#region setting values
-        String bank = JOptionPane.showInputDialog("Digite o valor a depositar");
+        String bank = JOptionPane.showInputDialog("Enter the value to deposit");
         double bankDouble = Double.parseDouble(bank);
         Cassino c1 = new Cassino();
         c1.setCash(bankDouble);
         Random gerador = new Random();
         while (true){
-        String apost = JOptionPane.showInputDialog("Digite o valor a apostar");
+        String apost = JOptionPane.showInputDialog("Enter the value to gamble");
         double apostDouble = Double.parseDouble(apost);
         c1.setGamble(apostDouble);
-        String cor = JOptionPane.showInputDialog("Apostar no Preto(black) ou no Vermelho(red)");
+        String cor = JOptionPane.showInputDialog("Gamble on Red(red) ou Black(black)?");
         int result = gerador.nextInt(1,3);
         System.out.println(result);
         c1.setResultado(result);
@@ -32,7 +32,7 @@ public class TesteCassino {
                 System.out.println("black");
                 c1.black();
             }else{
-                JOptionPane.showMessageDialog(null, "ERROr!, invalid index");
+                JOptionPane.showMessageDialog(null, "ERROR!, invalid index");
             }
         }
     //#endregion
