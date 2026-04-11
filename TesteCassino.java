@@ -29,10 +29,10 @@ public class TesteCassino {
         }else{
             int b = cor.compareTo("black");
             if(b == 0){
-                System.out.println("pretou");
+                System.out.println("black");
                 c1.black();
             }else{
-                JOptionPane.showMessageDialog(null, "ERRO!, index invalido");
+                JOptionPane.showMessageDialog(null, "ERROr!, invalid index");
             }
         }
     //#endregion
